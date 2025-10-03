@@ -1,0 +1,219 @@
+/* Reset and base styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    background-color: #f0f8ff; /* Light blue background */
+    color: #333;
+    padding: 20px;
+}
+
+/* Main resume container with Grid */
+.resume-container {
+    display: grid;
+    grid-template-columns: 30% 70%; /* Sidebar 30%, Main 70% */
+    grid-gap: 20px;
+    max-width: 1200px;
+    margin: 0 auto;
+    background-color: white;
+    border-radius: 10px;
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.1);
+    overflow: hidden;
+}
+
+/* Sidebar styles */
+aside {
+    background-color: #e6f2ff; /* Light blue sidebar */
+    padding: 30px;
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+
+/* Profile picture */
+aside img {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 4px solid #b3d9ff;
+    margin: 0 auto;
+    display: block;
+}
+
+/* Sidebar headings */
+aside h1 {
+    font-size: 1.5em;
+    color: #0066cc;
+    margin-bottom: 10px;
+    text-align: center;
+}
+
+aside h2 {
+    font-size: 1.3em;
+    color: #0066cc;
+    margin-bottom: 15px;
+    border-bottom: 2px solid #b3d9ff;
+    padding-bottom: 5px;
+}
+
+aside h3 {
+    font-size: 1.1em;
+    color: #666;
+    text-align: center;
+    font-style: italic;
+}
+
+/* Contact links */
+aside a {
+    display: block;
+    color: #0066cc;
+    text-decoration: none;
+    margin-bottom: 8px;
+    padding: 8px;
+    border-radius: 5px;
+    transition: background-color 0.3s;
+}
+
+aside a:hover {
+    background-color: #b3d9ff;
+}
+
+/* Skills list */
+aside ul {
+    list-style-type: none;
+    padding-left: 0;
+}
+
+aside li {
+    margin-bottom: 10px;
+    padding: 8px;
+    background-color: #f0f8ff;
+    border-radius: 5px;
+    border-left: 3px solid #0066cc;
+}
+
+/* Main content styles */
+main {
+    padding: 30px;
+    background-color: white;
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+
+/* Main content headings */
+main h2 {
+    font-size: 1.5em;
+    color: #0066cc;
+    margin-bottom: 15px;
+    border-bottom: 2px solid #b3d9ff;
+    padding-bottom: 5px;
+}
+
+/* Table styles */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 10px;
+}
+
+th, td {
+    padding: 12px;
+    text-align: left;
+    border-bottom: 1px solid #e6f2ff;
+}
+
+th {
+    background-color: #e6f2ff;
+    color: #0066cc;
+    font-weight: bold;
+}
+
+tr:hover {
+    background-color: #f0f8ff;
+}
+
+/* Lists in main content */
+main ul {
+    list-style-type: disc;
+    padding-left: 20px;
+}
+
+main li {
+    margin-bottom: 8px;
+}
+
+/* References section */
+main p {
+    margin-bottom: 10px;
+}
+
+/* Responsive Design */
+@media screen and (max-width: 768px) {
+    body {
+        padding: 10px;
+    }
+    
+    .resume-container {
+        grid-template-columns: 1fr; /* Single column layout */
+        grid-gap: 15px;
+    }
+    
+    aside {
+        padding: 20px;
+        gap: 20px;
+    }
+    
+    aside img {
+        width: 120px;
+        height: 120px;
+    }
+    
+    aside h1 {
+        font-size: 1.3em;
+    }
+    
+    aside h2 {
+        font-size: 1.2em;
+    }
+    
+    main {
+        padding: 20px;
+        gap: 20px;
+    }
+    
+    main h2 {
+        font-size: 1.3em;
+    }
+    
+    th, td {
+        padding: 8px;
+        font-size: 0.9em;
+    }
+}
+
+/* Additional small screen adjustments */
+@media screen and (max-width: 480px) {
+    aside h1 {
+        font-size: 1.1em;
+    }
+    
+    aside h2, main h2 {
+        font-size: 1.1em;
+    }
+    
+    th, td {
+        padding: 6px;
+        font-size: 0.85em;
+    }
+    
+    table {
+        font-size: 0.9em;
+    }
+}
